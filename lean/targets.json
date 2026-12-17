@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000020-C46B-LacunarySumsAtTheIteratedLogarithmScale",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8d68de2b0bfe8312af03bb596ea0c35eb24630dbe67747e411c3ef6caeceec8c",
+      "source": {
+        "revision": "fd5d976ca29879dfa98a2af6609754fc790de99e",
+        "path": "README.md",
+        "sha256": "de1c8ea3b6f1d1276e996e6e63070efd57364a8a7f6c4161626e9e0bff84cf3a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 995, main statement, sentence beginning “For example, is it true that”. Historical background in Er64b, Section II, printed p. 58, equations (15) and (16) and the first two sentences after (16).",
+        "prior_credit": "Paul Erdős gave an earlier lower-bound example and compared it with a general upper bound. Boon Suan Ho’s Theorem 1.2 gives a mean-zero counterexample to the indexed scale."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every lacunary sequence $(n_k)_{k\\ge 1}$ of positive integers and every real-valued $f\\in L^2([0,1])$, is it true that\n\n$$\n\\sum_{k=1}^{N} f(\\{\\alpha n_k\\})=o\\!\\left(N\\sqrt{\\log\\log N}\\right)\n\\qquad(N\\to\\infty)\n$$\n\nfor Lebesgue-almost every $\\alpha\\in[0,1]$? The braces denote the fractional part.",
+          "title": "Erdős Problem 995 on the almost-everywhere growth of lacunary sums",
+          "value": "The target fixes the growth scale for square-integrable samples along a Hadamard lacunary sequence and allows an exact comparison with Ho’s counterexample."
+        },
+        "zh": {
+          "statement": "对任意正整数间隙序列 $(n_k)_{k\\ge 1}$ 和任意实值函数 $f\\in L^2([0,1])$，下式是否对 Lebesgue 几乎处处的 $\\alpha\\in[0,1]$ 成立？\n\n$$\n\\sum_{k=1}^{N} f(\\{\\alpha n_k\\})=o\\!\\left(N\\sqrt{\\log\\log N}\\right)\n\\qquad(N\\to\\infty)\n$$\n\n此处花括号表示小数部分。",
+          "title": "间隙序列采样部分和的几乎处处增长率（Erdős 问题 995）",
+          "value": "固定平方可积函数沿 Hadamard 间隙序列采样的部分和尺度，以便逐项核对 Ho 的反例。"
+        }
+      }
+    }
+  }
 }
